@@ -1,4 +1,4 @@
-## Welcome to the FELLOW project
+## Welcome to the FunBioDiv project
 
 [![](https://github.com/FELLOW-flora/.github/raw/main/profile/banner-frbcesab_150dpi.png)](https://www.fondationbiodiversite.fr/en/about-the-foundation/le-cesab/) 
 
